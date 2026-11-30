@@ -116,11 +116,11 @@
             "id": 2325298,
             "language": "C",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-29T05:20:58Z",
+            "last_commit": "2026-11-29T22:26:13Z",
             "open_issues": 3,
             "owner": "torvalds",
             "repo": "linux",
-            "stars": 257162,
+            "stars": 257291,
             "topics": []
           },
           "first_seen": "2026-08-28T20:11:06.860Z"
@@ -174,7 +174,7 @@
             "open_issues": 250,
             "owner": "isocpp",
             "repo": "CppCoreGuidelines",
-            "stars": 45505,
+            "stars": 45507,
             "topics": []
           },
           "first_seen": "2026-08-28T20:11:06.860Z"
@@ -280,10 +280,10 @@
             "language": "SCSS",
             "license": "MIT",
             "last_commit": "2024-07-26T02:51:35Z",
-            "open_issues": 13,
+            "open_issues": 12,
             "owner": "mdo",
             "repo": "code-guide",
-            "stars": 8451,
+            "stars": 8450,
             "topics": []
           },
           "first_seen": "2026-08-28T20:11:06.860Z"
@@ -304,7 +304,7 @@
             "open_issues": 23,
             "owner": "airbnb",
             "repo": "css",
-            "stars": 6960,
+            "stars": 6959,
             "topics": []
           },
           "first_seen": "2026-08-28T20:11:06.860Z"
@@ -425,7 +425,7 @@
             "open_issues": 4,
             "owner": "pallets",
             "repo": "flask",
-            "stars": 75286,
+            "stars": 75319,
             "topics": [
               "flask",
               "jinja",
@@ -518,11 +518,11 @@
             "id": 23096959,
             "language": "Go",
             "license": "BSD-3-Clause",
-            "last_commit": "2026-11-27T18:16:26Z",
-            "open_issues": 9964,
+            "last_commit": "2026-11-30T20:58:25Z",
+            "open_issues": 9978,
             "owner": "golang",
             "repo": "go",
-            "stars": 139935,
+            "stars": 139993,
             "topics": [
               "go",
               "golang",
@@ -605,10 +605,10 @@
             "language": "SCSS",
             "license": "MIT",
             "last_commit": "2024-07-26T02:51:35Z",
-            "open_issues": 13,
+            "open_issues": 12,
             "owner": "mdo",
             "repo": "code-guide",
-            "stars": 8451,
+            "stars": 8450,
             "topics": []
           },
           "first_seen": "2026-08-28T20:11:06.860Z"
@@ -635,7 +635,7 @@
             "open_issues": 170,
             "owner": "airbnb",
             "repo": "javascript",
-            "stars": 148023,
+            "stars": 148024,
             "topics": [
               "arrow-functions",
               "es2015",
@@ -671,7 +671,7 @@
             "open_issues": 170,
             "owner": "airbnb",
             "repo": "javascript",
-            "stars": 148023,
+            "stars": 148024,
             "topics": [
               "arrow-functions",
               "es2015",
@@ -707,7 +707,7 @@
             "open_issues": 128,
             "owner": "standard",
             "repo": "standard",
-            "stars": 29427,
+            "stars": 29428,
             "topics": [
               "development",
               "ecmascript",
@@ -739,7 +739,7 @@
             "open_issues": 57,
             "owner": "rwaldron",
             "repo": "idiomatic.js",
-            "stars": 25714,
+            "stars": 25715,
             "topics": []
           },
           "first_seen": "2026-08-28T20:11:06.860Z"
@@ -787,7 +787,7 @@
             "open_issues": 85,
             "owner": "google",
             "repo": "styleguide",
-            "stars": 39888,
+            "stars": 39891,
             "topics": [
               "cpplint",
               "style-guide",
@@ -881,7 +881,7 @@
             "open_issues": 85,
             "owner": "google",
             "repo": "styleguide",
-            "stars": 39888,
+            "stars": 39891,
             "topics": [
               "cpplint",
               "style-guide",
@@ -912,7 +912,7 @@
             "open_issues": 170,
             "owner": "airbnb",
             "repo": "javascript",
-            "stars": 148023,
+            "stars": 148024,
             "topics": [
               "arrow-functions",
               "es2015",
@@ -1006,7 +1006,7 @@
             "open_issues": 17,
             "owner": "airbnb",
             "repo": "ruby",
-            "stars": 3886,
+            "stars": 3884,
             "topics": []
           },
           "first_seen": "2026-08-28T20:11:06.860Z"
@@ -1130,11 +1130,11 @@
             "id": 1148753,
             "language": "Java",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-28T15:59:26Z",
-            "open_issues": 528,
+            "last_commit": "2026-11-30T15:22:07Z",
+            "open_issues": 537,
             "owner": "spring-projects",
             "repo": "spring-framework",
-            "stars": 60338,
+            "stars": 60341,
             "topics": [
               "spring",
               "spring-framework",
@@ -1217,7 +1217,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T16:54:30.281Z",
+    "last_updated": "2026-11-30T21:19:50.937Z",
     "original_repository_info": {
       "archived": false,
       "description": "A list of awesome style guide.",
